@@ -1,133 +1,68 @@
 {
-  "schema": 1,
-  "name": "X7P_DUALBOOT Ubuntu 24.04 B-slot image",
-  "version": "2.0.0",
-  "release_tag": "v2.0.0",
-  "file": "x7lab_b_ubuntu_wechat.erofs",
-  "size": 2196680704,
-  "sha256": "e0398d7dd98437a38f6455d04309511f9335334068b6ce1df041fc55d34e8edb",
-  "parts_count": 24,
-  "part_size": 104857600,
-  "asset_base_url": "https://github.com/FOX-Bean/Dictionary-Pen-Ubuntu-Dependent-image/releases/download/v2.0.0/",
-  "parts": [
-    {
-      "name": "21",
-      "size": null
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part00",
-      "size": 104857600,
-      "sha256": "11dbb95cf50aa37ae534fcd6e57215b64559efe9abf97083b137c05aea8e3fcc"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part01",
-      "size": 104857600,
-      "sha256": "73279ab4959e160772ceffdadc58e2312fc6619db41dfcc7fec102a4313e6744"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part02",
-      "size": 104857600,
-      "sha256": "c69db2c9bcc1b926ef7ab9517c70574498c3dce8b22345c62636cef400dda15c"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part03",
-      "size": 104857600,
-      "sha256": "26b3250722ec817e0df6368d8751d4441e30755f728129f9b5f251d2b1c24258"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part04",
-      "size": 104857600,
-      "sha256": "5a3f392f4ea0e7964600719c30c558c7553e6e463f38ad8d21deb77b97bd889f"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part05",
-      "size": 104857600,
-      "sha256": "3ebf0064a41c85bd7e4710c2a2226489243527e56fbf5ac574782206c457750e"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part06",
-      "size": 104857600,
-      "sha256": "e638846694873a7489b1d0752a38b697de22bd01da9f993736d232b22845643c"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part07",
-      "size": 104857600,
-      "sha256": "5dd26a2af4ca97b09f57a45954e8c402c7543336bea15c7430cceb8cba117a74"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part08",
-      "size": 104857600,
-      "sha256": "9e7a433736fe117ff0bb65c8305684ed550d2c820b2a3d60a80067df1aa48057"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part09",
-      "size": 104857600,
-      "sha256": "f5d7d837a6826b4edbf445034bf5810c86456de4007acb66905bd14f5f8f3093"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part10",
-      "size": 104857600,
-      "sha256": "c99de76e5c5dc6b4910728f07956392538ed2ea2b2397e5ad0aac1b4e5e5c77d"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part11",
-      "size": 104857600,
-      "sha256": "00b46f59d2b0190f10d2a2fd1a26f30fd4bbf9bcd1f2976739c037530d176b66"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part12",
-      "size": 104857600,
-      "sha256": "a5ee88d90f4629f029dec55b0d4bfc40255c93d0f7aa4e721234e46c57635902"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part13",
-      "size": 104857600,
-      "sha256": "0e6a221b6b484468ec1632555732a17e4cd32b717588315f2e0c7b9d7a100f5a"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part14",
-      "size": 104857600,
-      "sha256": "03bef11d622ec9f60e5ddde0f34646071ca6ba80fd33e56137c2c76d9bf2ee7d"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part15",
-      "size": 104857600,
-      "sha256": "8c466b62c6a2aa535d0d3c0ffb5913135a3ab25f910f4e263d5cc3f789750aa1"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part16",
-      "size": 104857600,
-      "sha256": "00a92c3c5c4e4e0df50d70334a50766fcac050cebdd093e55ee77ac239fa3aa6"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part17",
-      "size": 104857600,
-      "sha256": "872183381dbd9181d45a37d7c861ca851d1a722dd3ce8bac887efe0558818605"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part18",
-      "size": 104857600,
-      "sha256": "c81d0b39a15a93c24b3395fd694b18ca168ad78c6433e23c101608954faa9a82"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part19",
-      "size": 104857600,
-      "sha256": "c29ad0c2098bfee4908223bb9fa65663510afea82e6a3d542948fc44ad4ef42d"
-    },
-    {
-      "name": "x7lab_b_ubuntu_wechat.erofs.part20",
-      "size": 99528704,
-      "sha256": "05e87361a33862001ad0dc3ea5dc96a3614b3a8e7977d270d1734aa132c882ea"
-    },
-    {
-      "name": "-rw-r--r--",
-      "size": 1,
-      "sha256": "root"
-    },
-    {
-      "name": "-rw-r--r--",
-      "size": 1,
-      "sha256": "root"
-    }
-  ]
+  "version": "3.0.0",
+  "date": "2026-12-26",
+  "status": "clean-real-device-verified",
+  "appid": "8009892108921203",
+  "store_amr": {
+    "path": "DSH_DOWNLOAD/X7P_DUALBOOT-3.0.0/X7P_DUALBOOT-3.0.0-store-both.amr",
+    "bytes": 1068006382,
+    "sha256": "95cd23ebc721bbf2aa63d9072cb27d66ba150bb20921e993433c3597406b8593",
+    "embedded": [
+      "wechat_4.1.13_arm64.deb",
+      "qq_3.2.28_arm64.deb",
+      "x7lab_b_ubuntu_slim.erofs"
+    ]
+  },
+  "base_amr": {
+    "path": "_incoming/x7lab/bootstrap27/X7P_DUALBOOT-3.0.0-bootstrap.amr",
+    "bytes": 41830156,
+    "sha256": "1f343398cd4f23da407577e42f09a8b99e71b433d58fc68ffe60a35d06d88534"
+  },
+  "ui": {
+    "path": "开发总集/workspace/X7P_DUALBOOT/dist/miniapp.amr",
+    "bytes": 133901,
+    "sha256": "9b10ac2b9939d2b07406fe738046d916cb411287a403f3ce30f16d3e65f21852"
+  },
+  "image": {
+    "path": "/userdisk/img/x7lab_b_ubuntu_slim.erofs",
+    "bytes": 617459712,
+    "sha256": "cb5b4dc8c3a6becc6af7a9fed3bc584016a01ff8c2e229970c7aea72c970a606",
+    "source": "embedded: payload/x7lab_b_ubuntu_slim.erofs inside store AMR (bootstrap copies to /userdisk/img and sha256 verifies)",
+    "download": "gh-proxy CDN (cdn/edgeone/hk round-robin + direct github fallback), curl -C - resume, 10 parts, per-part sha, final sha",
+    "embedded_in_store_amr": true,
+    "embedded_source_path": "C:/Users/Administrator/Desktop/System/_incoming/x7lab/x7lab_b_ubuntu_slim.erofs"
+  },
+  "runtime_sha256": {
+    "kiosk-shell.so": "0f601bf4c14e10c4ec47bc8fcfef0ebc3285df5dda54c69660cd3cab20c4b42a",
+    "x7lab-touchd": "8a77af15ba3452c3c5a7b717124e75751d3deadf4473537f8180b782051ea94c",
+    "x7lab_ubuntu_desktop.sh": "3a0e0ca13a4f5f3950cf0f68d7ba5daa465086079d8a406e9bef61ba88eeeffb",
+    "x7lab_fetch_image.sh": "53eef87f088d8060aa6e98a2d36d615e898c94dca4bf3aec5cf3b5bbbddd8e65",
+    "x7lab_deb_list.sh": "6508a5a34dec93fbdef7cabcd8fc278a24ceaf9ec0b40b0af3bd0e1bb9e7785b",
+    "x7lab_deb_install.sh": "0d926325f9063a3d7d184ea32c57d74816602dd04fc6e2ce693915976be77a5e",
+    "x7lab_launcher.sh": "31f0e8e91f2702c15cc2a6be6468c4f73fac51050ec5a9d816d74d77b9e566e9",
+    "x7lab_desktop_install.sh": "77473e96d6661071a011ddabb0e38625e287c5e87fae9d72bc6e69c9f9a0221b"
+  },
+  "verified": [
+    "clean A wipe /userdisk/x7lab → 133901B new-APPID AMR 8009892108921203 → bootstrap restored runtime and /userdisk/Favorite/LinuxSoftware",
+    "main UI v3.0.0 purple; clean bootstrap screenshot f19ccdfc",
+    "LinuxSoftware contains wechat_4.1.13_arm64.deb + qq_3.2.28_arm64.deb + sample-other-format.txt; x7lab_deb_list.sh detected all 3 files",
+    "x7lab_deb_install.sh from LinuxSoftware: DEB_OK=wechat 211831284B (app_wechat=1), DEB_OK=qq 196884820B (app_qq=1)",
+    "image missing → enter returned immediately with IMAGE_DOWNLOADING and background bash fetch; gh-proxy CDN 3-host round-robin + curl -C -; state downloading 13% @20s, parts grew to 99%, downloaded all 10 parts; after CRLF manifest + wait-deadlock fixes state=ready, image 617459712 sha cb5b4dc8 verified",
+    "clean B boot with newly downloaded image: 3.0.0 desktop New_Desktop-style (light icons/no clock, slot select only, launch button), HUD 860-wide view + icon-only right rail with cursor hidden",
+    "final clean state stock A with new AMR; app_wechat=1, ubuntu_ready=1"
+  ],
+  "known_limits": [
+    "任意新安装软件在桌面自动生成‘首字/图标’卡片 not implemented — LinuxSoftware and miniapp app manager lists them, installs via x7lab_deb_install.sh, but desktop only draws WeChat/QQ slots",
+    "MGNB VPN GUI access previously timed out; not used",
+    "GitHub 3.0.0 release asset upload pending status at doc write time; see manifest/github_release.json if updated later",
+    "desktop time 09:41 removed via per-active-slot assets (v2.7b) — clean bootstrap copy bug fixed in 3.0.0"
+  ],
+  "github_release": {
+    "status": "old releases deleted 2026-12-26",
+    "releases": 0
+  },
+  "notes": [
+    "2026-12-26 hotfix: splash restored in clean bootstrap; settings page actionable; desktop_map touchd; QQ card install from LinuxSoftware verified; full 617MB image embedded in the 1.068GB AMR; miniapp_cli accepts a valid 1.067GB padded test AMR."
+  ],
+  "updated_at": "2026-12-26"
 }
